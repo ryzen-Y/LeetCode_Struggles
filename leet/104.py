@@ -11,9 +11,10 @@ class Solution:
         if root == None:
             return 0
 
+        
         left_ht = self.maxDepth(root.left)
         right_ht = self.maxDepth(root.right)
 
-        curr = max(left_ht, right_ht) + 1
+        curr =  max(left_ht, right_ht) + 1
 
         return curr
